@@ -71,21 +71,26 @@ AI-News-Summariser/
 - Java JDK 8 or higher
 - Command Prompt / Terminal or IDE (IntelliJ IDEA, Eclipse, VS Code)
 
-### Steps
 
-1. Clone the repository:
+## Steps to Run the Project
+
+1. **Clone the repository**
    ```bash
    git clone https://github.com/imranpt/ai-news-summariser.git
-Navigate to the project directory:
+   ```
 
-cd ai-news-summariser
+2. **Navigate to the project directory**
+   ```bash
+   cd ai-news-summariser
+   ```
 
+3. **Compile the project**
+   ```bash
+   javac src/*.java
+   ```
 
-Compile the project:
+4. **Run the application**
+   ```bash
+   java src.MainApp
+   ```
 
-javac src/*.java
-
-
-Run the application:
-
-java src.MainApp
