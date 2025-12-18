@@ -1,4 +1,4 @@
-# AI News Summariser
+<img width="1832" height="349" alt="image" src="https://github.com/user-attachments/assets/ae3e9584-8f1f-4e97-9836-e0fed5962c2a" /># AI News Summariser
 
 AI News Summariser is a Java-based console application that allows users to input news articles and generate concise summaries. The application also supports viewing summary history and saving favourite summaries for later reference. It is designed to demonstrate clean software structure, object-oriented principles, and basic text processing logic.
 
@@ -18,18 +18,20 @@ AI News Summariser is a Java-based console application that allows users to inpu
 
 ## Project Structure
 
-AI-News-Summariser
+```text
+AI-News-Summariser/
 │
-├── src
-│ ├── MainApp.java
-│ ├── NewsSource.java
-│ ├── Summary.java
-│ ├── AIProcessor.java
-│ ├── HistoryManager.java
-│ └── FavoritesManager.java
+├── src/
+│   ├── MainApp.java
+│   ├── NewsSource.java
+│   ├── Summary.java
+│   ├── AIProcessor.java
+│   ├── HistoryManager.java
+│   └── FavoritesManager.java
 │
 ├── .gitignore
 └── README.md
+```
 
 ---
 
